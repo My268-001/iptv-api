@@ -1,11 +1,10 @@
 🕘️更新时间,#genre#
-2026-12-16 12:41:32,http://cdn5.163189.xyz/163189/rthk33
+2026-12-17 03:50:06,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
 CCTV-1,http://go.kdsvip.top/ysp/cctv1
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2
-CCTV-2,http://go.kdsvip.top/ysp/cctv2
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4
 CCTV-4,http://go.kdsvip.top/ysp/cctv4
