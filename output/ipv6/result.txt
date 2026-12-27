@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-27 09:12:15,http://go.kdsvip.top/ysp/cctv4
+2026-12-28 00:49:29,http://go.kdsvip.top/ysp/cctv4
 
 📺央视频道,#genre#
 CCTV-4,http://go.kdsvip.top/ysp/cctv4
@@ -8,4 +8,4 @@ CCTV-7,http://go.kdsvip.top/ysp/cctv7
 CCTV-9,http://cdn5.163189.xyz/163189/cctv9
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
-CCTV-16,http://cdn5.163189.xyz/163189/cctv16-2
+CCTV-16,https://cdn.qd.je/163189.php?id=cctv16-2
